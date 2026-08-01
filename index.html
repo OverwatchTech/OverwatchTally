@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Overwatch Tally — Every Bale. Every Gallon. Every Gate.</title>
+  <meta name="description" content="LoRaWAN monitoring for working livestock operations. Feed, water, gates, and equipment on one record — with days-of-feed-on-hand forecast forward. Built for range, not for Wi-Fi." />
+  <!-- REPLACE: set canonical + og:url + og:image + twitter:image + JSON-LD url/offers.url to the production domain before launch -->
+  <link rel="canonical" href="https://overwatchtally.com/" />
+  <meta name="theme-color" content="#16233F" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Overwatch Tally" />
+  <meta property="og:title" content="Overwatch Tally — Every Bale. Every Gallon. Every Gate." />
+  <meta property="og:description" content="LoRaWAN sensors on your bunks, troughs, gates, and equipment. One record of what actually happened on your operation today — and what it costs you tomorrow." />
+  <meta property="og:url" content="https://overwatchtally.com/" />
+  <meta property="og:image" content="https://overwatchtally.com/assets/img/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Overwatch Tally — Every Bale. Every Gallon. Every Gate." />
+  <meta name="twitter:description" content="One record of what actually happened on your operation today — and what it costs you tomorrow." />
+  <meta name="twitter:image" content="https://overwatchtally.com/assets/img/og.jpg" />
+
+  <link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="./assets/img/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="./assets/img/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,700..800&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./style.css" />
+
+  <!-- REPLACE: JSON-LD url + offers.url use the placeholder domain; add offers.price + priceCurrency when pricing is finalized -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Overwatch Tally",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "description": "LoRaWAN-native monitoring platform for working livestock operations. Feed rates, water consumption, gate events, equipment movement, and forward-looking forecasts on one record.",
+    "url": "https://overwatchtally.com/",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://overwatchtally.com/pricing.html",
+      "description": "Sensors, gateway, and platform. Priced per head."
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Overwatch"
+    }
+  }
+  </script>
+</head>
+<body class="has-rail">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="nav__wordmark" href="./index.html" aria-label="Overwatch Tally — home">
+        <span class="nav__glyph" aria-hidden="true">▪</span>OVERWATCH&nbsp;TALLY
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a class="nav__link" href="#measures">What it measures</a>
+        <a class="nav__link" href="#how">How it works</a>
+        <a class="nav__link" href="#story">Story</a>
+        <a class="nav__link" href="./pricing.html">Pricing</a>
+        <a class="btn btn--solid nav__cta" href="./pricing.html">
+          <span class="btn__label">See pricing</span><span class="btn__arrow" aria-hidden="true">→</span>
+        </a>
+      </nav>
+      <button class="nav__burger" id="nav-burger" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <span class="nav__burger-bar" aria-hidden="true"></span>
+        <span class="nav__burger-bar" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav class="mobile-menu__links" aria-label="Mobile">
+      <a class="mobile-menu__link" href="#measures">What it measures</a>
+      <a class="mobile-menu__link" href="#how">How it works</a>
+      <a class="mobile-menu__link" href="#story">Story</a>
+      <a class="mobile-menu__link" href="./pricing.html">Pricing</a>
+      <a class="btn btn--solid btn--lg mobile-menu__cta" href="./pricing.html">
+        <span class="btn__label">See pricing</span><span class="btn__arrow" aria-hidden="true">→</span>
+      </a>
+    </nav>
+    <p class="mobile-menu__line mono-label">EVERY BALE · EVERY GALLON · EVERY GATE</p>
+  </div>
+
+  <main id="main">
+
+    <!-- ============ 3.2 HERO — SCENE 1 ============ -->
+    <section class="hero" id="top" aria-label="Overwatch Tally — Every Bale, Every Gallon, Every Gate">
+      <div class="hero__media" aria-hidden="true">
+        <img class="hero__poster" src="./assets/video/scene-01-dawn-feed.poster.jpg" alt="" width="1920" height="1080" fetchpriority="high" />
+        <video class="hero__video" data-video="scene-1" muted playsinline preload="none" poster="./assets/video/scene-01-dawn-feed.poster.jpg" tabindex="-1">
+          <source src="./assets/video/scene-01-dawn-feed.mp4" type="video/mp4" />
+        </video>
+        <div class="hero__shade"></div>
+      </div>
+
+      <div class="container hero__content">
+        <h1 class="display hero__headline">
+          <span class="line" data-split>Every Bale.</span>
+          <span class="line" data-split>Every Gallon.</span>
+          <span class="line" data-split>Every Gate.</span>
+        </h1>
+        <p class="hero__sub" data-reveal>LoRaWAN sensors on your bunks, troughs, gates, and equipment. One record of what actually happened on your operation today&nbsp;— and what it costs you tomorrow.</p>
+        <div class="hero__ctas" data-reveal>
+          <a class="btn btn--solid btn--lg" href="./pricing.html">
+            <span class="btn__label">See pricing</span><span class="btn__arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="btn btn--ghost btn--lg" href="#how">
+            <span class="btn__label">Watch how it works</span><span class="btn__arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__readout mono" aria-hidden="true">
+        <div class="readout__row"><span class="readout__key">BUNK 04</span><span class="readout__glyph">▪</span><span class="readout__val" data-ro="bunk">1,240 lb dispensed</span></div>
+        <div class="readout__row"><span class="readout__key">TROUGH 02</span><span class="readout__glyph">▪</span><span class="readout__val" data-ro="trough">78% · 54°F</span></div>
+        <div class="readout__row"><span class="readout__key">GATE N-3</span><span class="readout__glyph">▪</span><span class="readout__val" data-ro="gate">OPEN 06:14</span></div>
+        <div class="readout__row"><span class="readout__key">TRUCK 1</span><span class="readout__glyph">▪</span><span class="readout__val" data-ro="truck">MOVING · PEN 4→6</span></div>
+      </div>
+
+      <div class="hero__cue" aria-hidden="true"><span class="hero__cue-line"></span></div>
+    </section>
+
+    <!-- ============ 3.3 STATS STRIP ============ -->
+    <section class="band band--navy stats" aria-label="Platform figures">
+      <!-- REPLACE: confirm all four figures before launch -->
+      <div class="container">
+        <ul class="stats__grid" role="list">
+          <li class="stat" data-stat="placeholder">
+            <span class="stat__value mono"><span data-count="6" data-count-format="plain">6</span>&nbsp;mi</span>
+            <span class="stat__label mono-label">Gateway range over open country</span>
+          </li>
+          <li class="stat" data-stat="placeholder">
+            <span class="stat__value mono"><span data-count="10" data-count-format="plain">10</span>&nbsp;yr</span>
+            <span class="stat__label mono-label">Sensor battery life, no recharging</span>
+          </li>
+          <li class="stat" data-stat="placeholder">
+            <span class="stat__value mono">&lt;&nbsp;<span data-count="30" data-count-format="plain">30</span>&nbsp;s</span>
+            <span class="stat__label mono-label">From gate event to your phone</span>
+          </li>
+          <li class="stat" data-stat="placeholder">
+            <span class="stat__value mono"><span data-count="0" data-count-format="plain">0</span></span>
+            <span class="stat__label mono-label">Wi-Fi access points required</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 3.4 MISSION ============ -->
+    <section class="band band--paper mission" id="mission" data-wipe="navy">
+      <div class="container grid mission__grid">
+        <div class="mission__left">
+          <p class="eyebrow mono-label"><span class="eyebrow__glyph" aria-hidden="true">▪</span>WHY WE BUILT IT</p>
+          <h2 class="display-2 mission__statement">
+            <span class="line" data-split>The operation already</span>
+            <span class="line" data-split>generates the data.</span>
+            <span class="line line--dim" data-split>Nobody was writing it down.</span>
+          </h2>
+        </div>
+        <div class="mission__right">
+          <p data-reveal>A feed truck runs a route every morning. Troughs fill and drain. Gates open. Rations get adjusted on a hunch, and by the time a problem shows up in body condition or a water line, it's been happening for two weeks.</p>
+          <p data-reveal>Overwatch Tally puts LoRaWAN sensors on the parts of the operation that already move, and keeps the record. Feed dispensed per pen. Water consumed per head. Which gates opened, when, and by whom. Where the equipment went. Then it looks forward: days of feed on hand, projected consumption, and cost per head before the invoice arrives.</p>
+          <p data-reveal>Not a replacement for knowing your livestock. A record of what happened while you were doing everything else.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3.5 THREE PILLARS ============ -->
+    <section class="band band--navy pillars" id="measures" data-wipe="paper">
+      <div class="container">
+        <p class="eyebrow mono-label"><span class="eyebrow__glyph" aria-hidden="true">▪</span>WHAT IT MEASURES</p>
+        <h2 class="sr-only">What it measures</h2>
+        <div class="pillars__grid" data-reveal-group>
+          <article class="pillar" data-accent="teal">
+            <p class="pillar__eyebrow mono-label"><span aria-hidden="true">▪</span>INTAKE</p>
+            <h3 class="pillar__title display-3">What goes in.</h3>
+            <p class="pillar__body">Load-cell and level sensors on bunks and troughs record feed dispensed and water consumed, per pen, per head, per hour. Sudden intake drops surface before they show up in the animal.</p>
+            <ul class="pillar__caps mono" role="list">
+              <li>Feed rate tracking</li>
+              <li>Bunk-level weights</li>
+              <li>Trough level &amp; temperature</li>
+              <li>Consumption per head</li>
+            </ul>
+          </article>
+          <article class="pillar" data-accent="water">
+            <p class="pillar__eyebrow mono-label"><span aria-hidden="true">▪</span>MOVEMENT</p>
+            <h3 class="pillar__title display-3">What moved, and when.</h3>
+            <p class="pillar__body">Magnetic gate contacts and equipment trackers timestamp every gate event and every feed truck route across the operation — including the ones nobody mentioned.</p>
+            <ul class="pillar__caps mono" role="list">
+              <li>Gate open/close events</li>
+              <li>Feed truck routing</li>
+              <li>Pasture rotation log</li>
+              <li>Equipment location</li>
+            </ul>
+          </article>
+          <article class="pillar" data-accent="hay">
+            <p class="pillar__eyebrow mono-label"><span aria-hidden="true">▪</span>FORESIGHT</p>
+            <h3 class="pillar__title display-3">What happens next.</h3>
+            <p class="pillar__body">Scheduled rations get checked against what actually got dispensed. Consumption trends project forward into days-of-feed-on-hand and cost per head, so ordering stops being a guess.</p>
+            <ul class="pillar__caps mono" role="list">
+              <li>Feed schedule adherence</li>
+              <li>Crew accountability</li>
+              <li>Consumption forecasting</li>
+              <li>Days of feed on hand</li>
+              <li>Cost per head projection</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3.6 HOW IT WORKS — SCENE 2 ============ -->
+    <section class="band band--paper how" id="how" data-wipe="navy">
+      <div class="container">
+        <p class="eyebrow mono-label"><span class="eyebrow__glyph" aria-hidden="true">▪</span>FROM SENSOR TO SCREEN</p>
+        <h2 class="sr-only">How it works</h2>
+        <div class="how__layout">
+          <div class="how__media">
+            <div class="frame frame--video">
+              <div class="frame__bar" aria-hidden="true">
+                <span class="frame__dot"></span><span class="frame__dot"></span><span class="frame__dot"></span>
+                <span class="frame__title mono">THE MEASURE · FIELD FOOTAGE</span>
+              </div>
+              <div class="frame__body">
+                <img class="how__poster" src="./assets/video/scene-02-the-measure.poster.jpg" alt="A sensor on a water trough, and the operations office where its readings land" width="1920" height="1080" loading="lazy" />
+                <video class="how__video" data-video="scene-2" muted playsinline preload="metadata" poster="./assets/video/scene-02-the-measure.poster.jpg" tabindex="-1" aria-hidden="true">
+                  <source src="./assets/video/scene-02-the-measure.mp4" type="video/mp4" />
+                </video>
+              </div>
+            </div>
+          </div>
+          <ol class="how__steps" role="list">
+            <li class="step" data-step="0">
+              <h3 class="step__label mono-label"><span aria-hidden="true">▪</span>INSTALL</h3>
+              <p class="step__body">Mount Milesight sensors on the bunks, troughs, gates, and equipment you already have. Battery-powered, weatherproof, no trenching and no new wiring.</p>
+            </li>
+            <li class="step" data-step="1">
+              <h3 class="step__label mono-label"><span aria-hidden="true">▪</span>CONNECT</h3>
+              <p class="step__body">One LoRaWAN gateway covers the operation — miles of open range, through dust, weather, and steel. No Wi-Fi extension, no cell coverage at the far pasture required.</p>
+            </li>
+            <li class="step" data-step="2">
+              <h3 class="step__label mono-label"><span aria-hidden="true">▪</span>SEE IT</h3>
+              <p class="step__body">Readings land in Overwatch Tally within seconds. Feed, water, gates, and equipment on one timeline, on any screen in the shop or in your hand.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3.7 STORY ============ -->
+    <section class="band band--navy story" id="story" data-wipe="paper">
+      <div class="container grid story__grid">
+        <div class="story__lead">
+          <p class="eyebrow mono-label"><span class="eyebrow__glyph" aria-hidden="true">▪</span>WHO BUILT IT</p>
+          <h2 class="display-2 story__quote">
+            <span class="line" data-split>Twenty years of building systems.</span>
+            <span class="line line--dim" data-split>Then some friends in the cattle business asked a question nobody had answered.</span>
+          </h2>
+        </div>
+        <div class="story__body">
+          <p data-reveal>Overwatch Tally started with a conversation, not a business plan. Friends running livestock operations knew what they needed to see — feed rates, water consumption, who opened which gate, what next month's feed bill was going to look like — and knew there was no practical way to see it. Consumer smart-farm gear assumed Wi-Fi. Enterprise ag platforms assumed a budget and an IT department.</p>
+          <p data-reveal>Two decades of building and shipping systems for operations that cannot afford downtime went into the answer. Rugged LoRaWAN hardware that works where there's no signal. A platform that speaks in bales, gallons, gates, and head — not in dashboards for their own sake.</p>
+          <p class="story__kicker mono" data-reveal>Built for the people who are already up at 5 a.m.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3.8 PRODUCT ============ -->
+    <section class="band band--paper product" id="product" data-wipe="navy">
+      <div class="container">
+        <p class="eyebrow mono-label"><span class="eyebrow__glyph" aria-hidden="true">▪</span>THE PANE OF GLASS</p>
+        <h2 class="display-2 product__title"><span class="line" data-split>The whole operation,</span> <span class="line" data-split>one screen.</span></h2>
+
+        <div class="product__layout">
+          <div class="product__frame" data-reveal>
+            <div class="frame frame--app">
+              <div class="frame__bar" aria-hidden="true">
+                <span class="frame__dot"></span><span class="frame__dot"></span><span class="frame__dot"></span>
+                <span class="frame__title mono">OVERWATCH TALLY · OPERATION VIEW</span>
+              </div>
+              <div class="dash" role="img" aria-label="Overwatch Tally dashboard showing feed rate, trough levels, gate events, and a days-of-feed-on-hand forecast">
+                <header class="dash__top">
+                  <span class="dash__crumb mono">FLYING A · PENS 1–12</span>
+                  <span class="dash__chip dash__chip--alert mono is-alert">2 ALERTS</span>
+                  <span class="dash__clock mono" data-dash="clock">05:40</span>
+                </header>
+                <div class="dash__grid">
+                  <section class="dash__card dash__card--chart">
+                    <p class="dash__label mono">FEED RATE · BUNK LINE A</p>
+                    <p class="dash__big mono"><span data-dash="rate">412</span> <span class="dash__unit">lb/hr</span></p>
+                    <svg class="dash__chart" viewBox="0 0 280 88" preserveAspectRatio="none" aria-hidden="true">
+                      <line class="dash__gridline" x1="0" y1="22" x2="280" y2="22" />
+                      <line class="dash__gridline" x1="0" y1="44" x2="280" y2="44" />
+                      <line class="dash__gridline" x1="0" y1="66" x2="280" y2="66" />
+                      <polyline class="dash__line" points="0,72 24,70 44,58 66,60 92,40 118,44 142,30 168,34 190,22 214,26 236,18 258,20 280,14" />
+                      <polyline class="dash__line dash__line--forecast" points="200,24 240,18 280,12" />
+                    </svg>
+                  </section>
+                  <section class="dash__card dash__card--gauge">
+                    <p class="dash__label mono">WATER · TROUGHS</p>
+                    <div class="gauge">
+                      <span class="gauge__name mono">TROUGH 02</span>
+                      <span class="gauge__bar"><span class="gauge__fill" style="width:78%"></span></span>
+                      <span class="gauge__val mono">78% · 54°F</span>
+                    </div>
+                    <div class="gauge">
+                      <span class="gauge__name mono">TROUGH 05</span>
+                      <span class="gauge__bar"><span class="gauge__fill" style="width:64%"></span></span>
+                      <span class="gauge__val mono">64% · 55°F</span>
+                    </div>
+                    <div class="gauge is-alert">
+                      <span class="gauge__name mono">TROUGH 07</span>
+                      <span class="gauge__bar"><span class="gauge__fill" style="width:22%"></span></span>
+                      <span class="gauge__val mono">22% · LOW</span>
+                    </div>
+                  </section>
+                  <section class="dash__card dash__card--log">
+                    <p class="dash__label mono">GATE EVENTS</p>
+                    <ul class="log mono" role="list">
+                      <li class="log__row"><span class="log__time">05:31</span><span class="log__event">GATE E-1 OPEN · CREW</span></li>
+                      <li class="log__row"><span class="log__time">05:24</span><span class="log__event">GATE E-1 CLOSED · CREW</span></li>
+                      <li class="log__row"><span class="log__time">05:12</span><span class="log__event">GATE W-2 OPEN · TRUCK 2</span></li>
+                      <li class="log__row is-alert"><span class="log__time">04:58</span><span class="log__event">GATE S-2 OPEN · NO CLOSE 42 MIN</span></li>
+                    </ul>
+                  </section>
+                  <section class="dash__card dash__card--forecast">
+                    <p class="dash__label mono">DAYS OF FEED ON HAND</p>
+                    <p class="dash__forecast mono">18<span class="dash__forecast-unit">days</span></p>
+                    <p class="dash__forecast-sub mono">PROJECTED · $2.14 / HEAD / DAY</p>
+                  </section>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product__captions">
+            <div class="caption" data-reveal>
+              <h3 class="caption__title">Feed rate, live</h3>
+              <p class="caption__body">Every bunk reports dispensed weight as the truck runs the route. The chart is the morning, exactly as it happened.</p>
+            </div>
+            <div class="caption" data-reveal>
+              <h3 class="caption__title">Water, per pen</h3>
+              <p class="caption__body">Trough level and temperature land every few minutes. A slow leak or a stuck float shows up hours before an empty trough does.</p>
+            </div>
+            <div class="caption" data-reveal>
+              <h3 class="caption__title">The forecast that orders feed</h3>
+              <p class="caption__body">Days of feed on hand, projected from what the operation actually consumed — not from the sack count somebody remembered.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3.9 IN THE FIELD — SCENE 3 ============ -->
+    <section class="band band--navy field" id="field" data-wipe="paper">
+      <div class="field__media" aria-hidden="true">
+        <img class="field__poster" src="./assets/video/scene-03-the-herd.poster.jpg" alt="" width="1920" height="1080" loading="lazy" />
+        <video class="field__video" data-video="scene-3" muted playsinline preload="none" poster="./assets/video/scene-03-the-herd.poster.jpg" tabindex="-1">
+          <source src="./assets/video/scene-03-the-herd.mp4" type="video/mp4" />
+        </video>
+        <div class="field__shade"></div>
+      </div>
+      <div class="container field__content">
+        <p class="eyebrow mono-label"><span class="eyebrow__glyph" aria-hidden="true">▪</span>IN THE FIELD</p>
+        <!-- REPLACE: operation snapshot below is placeholder content — confirm with a real customer before launch -->
+        <h2 class="display-2 field__title"><span class="line" data-split>On the record</span> <span class="line" data-split>since first frost.</span></h2>
+        <p class="field__body" data-reveal>A stocker operation in the Sandhills put sensors on fourteen bunks, nine troughs, and eleven gates. The first week of the record settled a two-year argument about the morning feed route.</p>
+        <div class="field__cards" data-reveal-group>
+          <div class="snapshot">
+            <span class="snapshot__label mono-label">HEAD COUNT</span>
+            <span class="snapshot__value mono">2,400</span>
+            <span class="snapshot__note">Stockers on summer grass</span>
+          </div>
+          <div class="snapshot">
+            <span class="snapshot__label mono-label">SENSORS</span>
+            <span class="snapshot__value mono">63</span>
+            <span class="snapshot__note">Bunks, troughs, gates, two trucks</span>
+          </div>
+          <div class="snapshot">
+            <span class="snapshot__label mono-label">WHAT CHANGED</span>
+            <span class="snapshot__value mono">−38 min</span>
+            <span class="snapshot__note">Daily trough checks, replaced by the record</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3.10 FINAL CTA ============ -->
+    <section class="band band--navy band--deep cta" id="cta">
+      <div class="container cta__inner">
+        <h2 class="display-2 cta__title">
+          <span class="line" data-split>Every Bale. Every Gallon. Every Gate.</span>
+          <span class="line line--accent" data-split>Now on the record.</span>
+        </h2>
+        <a class="btn btn--solid btn--xl" href="./pricing.html" data-reveal>
+          <span class="btn__label">See pricing</span><span class="btn__arrow" aria-hidden="true">→</span>
+        </a>
+        <p class="cta__line mono-label" data-reveal>SENSORS, GATEWAY, AND PLATFORM. PRICED PER HEAD.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ 3.11 FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="footer__wordmark" href="./index.html"><span class="nav__glyph" aria-hidden="true">▪</span>OVERWATCH&nbsp;TALLY</a>
+          <p class="footer__tag">The operating record for a working livestock operation.</p>
+        </div>
+        <nav class="footer__col" aria-label="Product">
+          <h3 class="footer__head mono-label">PRODUCT</h3>
+          <a href="./index.html#measures">What it measures</a>
+          <a href="./index.html#how">How it works</a>
+          <a href="./index.html#product">The dashboard</a>
+          <a href="./pricing.html">Pricing</a>
+        </nav>
+        <nav class="footer__col" aria-label="Company">
+          <h3 class="footer__head mono-label">COMPANY</h3>
+          <a href="./index.html#story">Story</a>
+          <!-- REPLACE: confirm contact email before launch -->
+          <a href="mailto:hello@overwatchtally.com">hello@overwatchtally.com</a>
+          <!-- REPLACE: social links are placeholder slots -->
+          <a href="#" rel="noopener">YouTube</a>
+          <a href="#" rel="noopener">Instagram</a>
+        </nav>
+        <nav class="footer__col" aria-label="Support">
+          <h3 class="footer__head mono-label">SUPPORT</h3>
+          <a href="./pricing.html#faq">Common questions</a>
+          <!-- REPLACE: install guide + gateway coverage links are placeholder slots -->
+          <a href="#">Install guide</a>
+          <a href="#">Gateway coverage</a>
+          <!-- REPLACE: confirm support email before launch -->
+          <a href="mailto:support@overwatchtally.com">support@overwatchtally.com</a>
+        </nav>
+      </div>
+      <div class="footer__base">
+        <p class="footer__line mono">Overwatch Tally — an Overwatch company</p>
+        <p class="footer__copyright mono">© 2026 Overwatch. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ TELEMETRY RAIL ============ -->
+  <aside class="rail" id="rail" aria-hidden="true">
+    <div class="rail__clock">
+      <span class="rail__time mono" data-rail="clock">05:40</span>
+      <span class="rail__zone mono">RANCH&nbsp;TIME</span>
+    </div>
+    <div class="rail__track"><span class="rail__dot"></span></div>
+    <div class="rail__items">
+      <div class="rail__item">
+        <span class="rail__label mono">BUNK&nbsp;04</span>
+        <span class="rail__val mono" data-rail="bunk">0 lb</span>
+      </div>
+      <div class="rail__item">
+        <span class="rail__label mono">TRGH&nbsp;02</span>
+        <span class="rail__val mono" data-rail="trough">82%</span>
+      </div>
+      <div class="rail__item">
+        <span class="rail__label mono">GATE&nbsp;N-3</span>
+        <span class="rail__val mono" data-rail="gate">CLOSED</span>
+      </div>
+      <div class="rail__item">
+        <span class="rail__label mono">TRUCK&nbsp;1</span>
+        <span class="rail__val mono" data-rail="truck">PARKED</span>
+      </div>
+    </div>
+  </aside>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lenis/1.1.13/lenis.min.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
