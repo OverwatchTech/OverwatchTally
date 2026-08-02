@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Overwatch Tally — Every Bale. Every Gallon. Every Gate.</title>
-  <meta name="description" content="LoRaWAN monitoring for working livestock operations. Feed, water, gates, and equipment on one record — with days-of-feed-on-hand forecast forward. Built for range, not for Wi-Fi." />
+  <meta name="description" content="Sensor monitoring for working livestock operations — no Wi-Fi required. Feed, water, gates, and equipment on one record, with days-of-feed-on-hand forecast forward." />
   <!-- REPLACE: set canonical + og:url + og:image + twitter:image + JSON-LD url/offers.url to the production domain before launch -->
   <link rel="canonical" href="https://overwatchtally.com/" />
   <meta name="theme-color" content="#16233F" />
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Overwatch Tally" />
   <meta property="og:title" content="Overwatch Tally — Every Bale. Every Gallon. Every Gate." />
-  <meta property="og:description" content="LoRaWAN sensors on your bunks, troughs, gates, and equipment. One record of what actually happened on your operation today — and what it costs you tomorrow." />
+  <meta property="og:description" content="Sensors on your pens, troughs, gates, and equipment. One record of what actually happened on your operation today — and what it costs you tomorrow." />
   <meta property="og:url" content="https://overwatchtally.com/" />
   <meta property="og:image" content="https://overwatchtally.com/assets/img/og.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -38,12 +38,12 @@
     "name": "Overwatch Tally",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Web",
-    "description": "LoRaWAN-native monitoring platform for working livestock operations. Feed rates, water consumption, gate events, equipment movement, and forward-looking forecasts on one record.",
+    "description": "Monitoring platform for working livestock operations — no Wi-Fi required. Feed rates, water consumption, gate events, equipment movement, and forward-looking forecasts on one record.",
     "url": "https://overwatchtally.com/",
     "offers": {
       "@type": "Offer",
       "url": "https://overwatchtally.com/pricing.html",
-      "description": "Sensors, gateway, and platform. Priced per head."
+      "description": "Sensors, gateway, and platform. Priced per sensor."
     },
     "publisher": {
       "@type": "Organization",
@@ -109,7 +109,7 @@
           <span class="line" data-split>Every Gallon.</span>
           <span class="line" data-split>Every Gate.</span>
         </h1>
-        <p class="hero__sub" data-reveal>LoRaWAN sensors on your bunks, troughs, gates, and equipment. One record of what actually happened on your operation today&nbsp;— and what it costs you tomorrow.</p>
+        <p class="hero__sub" data-reveal>Sensors on your pens, troughs, gates, and equipment. One record of what actually happened on your operation today&nbsp;— and what it costs you tomorrow.</p>
         <div class="hero__ctas" data-reveal>
           <a class="btn btn--solid btn--lg" href="./pricing.html">
             <span class="btn__label">See pricing</span><span class="btn__arrow" aria-hidden="true">→</span>
@@ -121,7 +121,7 @@
       </div>
 
       <div class="hero__readout mono" aria-hidden="true">
-        <div class="readout__row"><span class="readout__key">BUNK 04</span><span class="readout__glyph">▪</span><span class="readout__val" data-ro="bunk">1,240 lb dispensed</span></div>
+        <div class="readout__row"><span class="readout__key">PEN 04</span><span class="readout__glyph">▪</span><span class="readout__val" data-ro="bunk">1,240 lb dispensed</span></div>
         <div class="readout__row"><span class="readout__key">TROUGH 02</span><span class="readout__glyph">▪</span><span class="readout__val" data-ro="trough">78% · 54°F</span></div>
         <div class="readout__row"><span class="readout__key">GATE N-3</span><span class="readout__glyph">▪</span><span class="readout__val" data-ro="gate">OPEN 06:14</span></div>
         <div class="readout__row"><span class="readout__key">TRUCK 1</span><span class="readout__glyph">▪</span><span class="readout__val" data-ro="truck">MOVING · PEN 4→6</span></div>
@@ -168,7 +168,7 @@
         </div>
         <div class="mission__right">
           <p data-reveal>A feed truck runs a route every morning. Troughs fill and drain. Gates open. Rations get adjusted on a hunch, and by the time a problem shows up in body condition or a water line, it's been happening for two weeks.</p>
-          <p data-reveal>Overwatch Tally puts LoRaWAN sensors on the parts of the operation that already move, and keeps the record. Feed dispensed per pen. Water consumed per head. Which gates opened, when, and by whom. Where the equipment went. Then it looks forward: days of feed on hand, projected consumption, and cost per head before the invoice arrives.</p>
+          <p data-reveal>Overwatch Tally puts small, battery-powered sensors on the parts of the operation that already move, and keeps the record. Feed dispensed per pen. Water consumed per head. Which gates opened, when, and by whom. Where the equipment went. Then it looks forward: days of feed on hand, projected consumption, and cost per head before the invoice arrives.</p>
           <p data-reveal>Not a replacement for knowing your livestock. A record of what happened while you were doing everything else.</p>
         </div>
       </div>
@@ -183,10 +183,10 @@
           <article class="pillar" data-accent="teal">
             <p class="pillar__eyebrow mono-label"><span aria-hidden="true">▪</span>INTAKE</p>
             <h3 class="pillar__title display-3">What goes in.</h3>
-            <p class="pillar__body">Load-cell and level sensors on bunks and troughs record feed dispensed and water consumed, per pen, per head, per hour. Sudden intake drops surface before they show up in the animal.</p>
+            <p class="pillar__body">Scales and level sensors on pens and troughs record feed dispensed and water consumed — per pen, per head, per hour. Sudden intake drops surface before they show up in the animal.</p>
             <ul class="pillar__caps mono" role="list">
               <li>Feed rate tracking</li>
-              <li>Bunk-level weights</li>
+              <li>Pen-level feed weights</li>
               <li>Trough level &amp; temperature</li>
               <li>Consumption per head</li>
             </ul>
@@ -241,11 +241,11 @@
           <ol class="how__steps" role="list">
             <li class="step" data-step="0">
               <h3 class="step__label mono-label"><span aria-hidden="true">▪</span>INSTALL</h3>
-              <p class="step__body">Mount Milesight sensors on the bunks, troughs, gates, and equipment you already have. Battery-powered, weatherproof, no trenching and no new wiring.</p>
+              <p class="step__body">Mount the sensors on the pens, troughs, gates, and equipment you already have. Battery-powered, weatherproof, no trenching and no new wiring.</p>
             </li>
             <li class="step" data-step="1">
               <h3 class="step__label mono-label"><span aria-hidden="true">▪</span>CONNECT</h3>
-              <p class="step__body">One LoRaWAN gateway covers the operation — miles of open range, through dust, weather, and steel. No Wi-Fi extension, no cell coverage at the far pasture required.</p>
+              <p class="step__body">One gateway covers the whole operation — miles of open range, through dust, weather, and steel. No Wi-Fi, no cell coverage needed at the far pasture. The long-range radio behind it is called LoRaWAN, and that's all you'll ever need to know about it.</p>
             </li>
             <li class="step" data-step="2">
               <h3 class="step__label mono-label"><span aria-hidden="true">▪</span>SEE IT</h3>
@@ -268,7 +268,7 @@
         </div>
         <div class="story__body">
           <p data-reveal>Overwatch Tally started with a conversation, not a business plan. Friends running livestock operations knew what they needed to see — feed rates, water consumption, who opened which gate, what next month's feed bill was going to look like — and knew there was no practical way to see it. Consumer smart-farm gear assumed Wi-Fi. Enterprise ag platforms assumed a budget and an IT department.</p>
-          <p data-reveal>Two decades of building and shipping systems for operations that cannot afford downtime went into the answer. Rugged LoRaWAN hardware that works where there's no signal. A platform that speaks in bales, gallons, gates, and head — not in dashboards for their own sake.</p>
+          <p data-reveal>Two decades of building and shipping systems for operations that cannot afford downtime went into the answer. Rugged long-range hardware that works where there's no signal. A platform that speaks in bales, gallons, gates, and head — not in dashboards for their own sake.</p>
           <p class="story__kicker mono" data-reveal>Built for the people who are already up at 5 a.m.</p>
         </div>
       </div>
@@ -295,7 +295,7 @@
                 </header>
                 <div class="dash__grid">
                   <section class="dash__card dash__card--chart">
-                    <p class="dash__label mono">FEED RATE · BUNK LINE A</p>
+                    <p class="dash__label mono">FEED RATE · PENS 1–6</p>
                     <p class="dash__big mono"><span data-dash="rate">412</span> <span class="dash__unit">lb/hr</span></p>
                     <svg class="dash__chart" viewBox="0 0 280 88" preserveAspectRatio="none" aria-hidden="true">
                       <line class="dash__gridline" x1="0" y1="22" x2="280" y2="22" />
@@ -345,7 +345,7 @@
           <div class="product__captions">
             <div class="caption" data-reveal>
               <h3 class="caption__title">Feed rate, live</h3>
-              <p class="caption__body">Every bunk reports dispensed weight as the truck runs the route. The chart is the morning, exactly as it happened.</p>
+              <p class="caption__body">Every pen reports dispensed weight as the truck runs the route. The chart is the morning, exactly as it happened.</p>
             </div>
             <div class="caption" data-reveal>
               <h3 class="caption__title">Water, per pen</h3>
@@ -373,7 +373,7 @@
         <p class="eyebrow mono-label"><span class="eyebrow__glyph" aria-hidden="true">▪</span>IN THE FIELD</p>
         <!-- REPLACE: operation snapshot below is placeholder content — confirm with a real customer before launch -->
         <h2 class="display-2 field__title"><span class="line" data-split>On the record</span> <span class="line" data-split>since first frost.</span></h2>
-        <p class="field__body" data-reveal>A stocker operation in the Sandhills put sensors on fourteen bunks, nine troughs, and eleven gates. The first week of the record settled a two-year argument about the morning feed route.</p>
+        <p class="field__body" data-reveal>A stocker operation in the Sandhills put sensors on fourteen pens, nine troughs, and eleven gates. The first week of the record settled a two-year argument about the morning feed route.</p>
         <div class="field__cards" data-reveal-group>
           <div class="snapshot">
             <span class="snapshot__label mono-label">HEAD COUNT</span>
@@ -383,7 +383,7 @@
           <div class="snapshot">
             <span class="snapshot__label mono-label">SENSORS</span>
             <span class="snapshot__value mono">63</span>
-            <span class="snapshot__note">Bunks, troughs, gates, two trucks</span>
+            <span class="snapshot__note">Pens, troughs, gates, two trucks</span>
           </div>
           <div class="snapshot">
             <span class="snapshot__label mono-label">WHAT CHANGED</span>
@@ -404,7 +404,7 @@
         <a class="btn btn--solid btn--xl" href="./pricing.html" data-reveal>
           <span class="btn__label">See pricing</span><span class="btn__arrow" aria-hidden="true">→</span>
         </a>
-        <p class="cta__line mono-label" data-reveal>SENSORS, GATEWAY, AND PLATFORM. PRICED PER HEAD.</p>
+        <p class="cta__line mono-label" data-reveal>SENSORS, GATEWAY, AND PLATFORM. PRICED PER SENSOR.</p>
       </div>
     </section>
 
@@ -460,7 +460,7 @@
     <div class="rail__track"><span class="rail__dot"></span></div>
     <div class="rail__items">
       <div class="rail__item">
-        <span class="rail__label mono">BUNK&nbsp;04</span>
+        <span class="rail__label mono">PEN&nbsp;04</span>
         <span class="rail__val mono" data-rail="bunk">0 lb</span>
       </div>
       <div class="rail__item">
